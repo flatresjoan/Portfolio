@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://j-flatres.github.io/portfolio/sitemap.xml
+Sitemap: https://flatresjoan.github.io/Portfolio/sitemap.xml

@@ -23,7 +23,7 @@ docs/                   CV en PDF
 2. **Textes à valider** (repérés par `À VÉRIFIER`, `À RELIRE`, `À FAIRE` dans le code) :
    ta situation dans l'accueil, la bio « À propos », la vidéo du projet 4.
 3. **CV** : le PDF de `docs/` est la version web du CV (sans adresse ni téléphone). Garde le même nom de fichier si tu le remplaces.
-4. **Nom de domaine** : après l'achat, remplacer `https://j-flatres.github.io/portfolio` par
+4. **Nom de domaine** : après l'achat, remplacer `https://flatresjoan.github.io/Portfolio` par
    `https://joanflatres.fr` dans tous les fichiers, puis Settings → Pages → Custom domain.
 
 ## Ajouter un projet
